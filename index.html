@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>负翁教AI · 联系方式</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif; }
+  body { background:#FFF6E3; min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:32px 20px; }
+  .card { background:#fff; border-radius:20px; box-shadow:0 6px 24px rgba(0,0,0,.08); width:100%; max-width:420px; padding:28px 22px; margin-bottom:20px; text-align:center; }
+  h1 { font-size:26px; color:#D7263D; margin-bottom:6px; }
+  .sub { font-size:14px; color:#888; margin-bottom:22px; }
+  .qr { width:220px; height:220px; border:3px dashed #bbb; border-radius:12px; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; color:#aaa; font-size:14px; background:#fafafa; }
+  .qr img { width:100%; height:100%; object-fit:contain; border-radius:10px; }
+  .tag { display:inline-block; background:#FFE9B0; color:#8a6d00; font-size:12px; border-radius:20px; padding:3px 12px; margin-bottom:14px; }
+  .btn { display:block; width:100%; padding:14px; border:none; border-radius:12px; font-size:17px; font-weight:600; cursor:pointer; margin-top:10px; }
+  .btn-weixin { background:#07C160; color:#fff; }
+  .btn-shop { background:#D7263D; color:#fff; }
+  .hint { font-size:12px; color:#999; margin-top:10px; line-height:1.7; }
+  .footer { font-size:12px; color:#aaa; margin-top:auto; padding-top:20px; }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>负翁教AI</h1>
+    <div class="sub">一个网贷逾期的人的AI踩坑笔记</div>
+
+    <span class="tag">① 加微信 · 交个朋友</span>
+    <div class="qr" id="qrWeixin">
+      <!-- 上线时替换：把 qr_weixin.png（个人微信二维码）放到同目录，取消下面注释 -->
+      <img src="qr_weixin.png" onerror="this.parentNode.innerHTML='微信搜「负翁教AI」<br>即可添加我'">
+    </div>
+    <button class="btn btn-weixin" onclick="copyId()">复制微信号：负翁教AI</button>
+    <div class="hint">复制后打开微信 → 搜一搜 → 粘贴搜索</div>
+  </div>
+
+  <div class="card">
+    <span class="tag">② 扫码进「17.8陪跑群」</span>
+    <div class="qr">
+      <!-- 上线时替换：qr_group.png（微信群二维码/企微活码）放同目录 -->
+      <img src="qr_group.png" onerror="this.parentNode.innerHTML='此处放微信群二维码<br>qr_group.png'">
+    </div>
+    <div class="hint">群二维码48小时有效，扫不进找微信客服要新的<br>（建议用企业微信「活码」，永久有效可自动续）</div>
+  </div>
+
+  <div class="card">
+    <span class="tag">③ 17.8元入群（含踩坑笔记）</span>
+    <div class="hint" style="font-size:14px;color:#555;">视频号搜「负翁教AI」→ 主页小店<br>下单「AI入门陪跑群·入群资格」→ 客服发群码</div>
+    <button class="btn btn-shop" onclick="copyBrand()">复制「负翁教AI」去视频号搜</button>
+  </div>
+
+  <div class="footer">负翁教AI · 全网同名 · 一起搞钱</div>
+
+<script>
+function copyText(t, msg){
+  if (navigator.clipboard) { navigator.clipboard.writeText(t).then(()=>alert(msg)); }
+  else { const i=document.createElement('input'); i.value=t; document.body.appendChild(i); i.select(); document.execCommand('copy'); document.body.removeChild(i); alert(msg); }
+}
+function copyId(){ copyText('负翁教AI', '已复制！打开微信搜索添加'); }
+function copyBrand(){ copyText('负翁教AI', '已复制！打开视频号搜索'); }
+</script>
+</body>
+</html>
